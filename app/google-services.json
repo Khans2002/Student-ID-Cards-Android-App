@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "699988666691",
+    "project_id": "gm-educore",
+    "storage_bucket": "gm-educore.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699988666691:android:26b422a6d39468176e27f6",
+        "android_client_info": {
+          "package_name": "com.example.gmeducore"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "699988666691-o4qjc97uqhof5227dotggk9nftvaqg8e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gmeducore",
+            "certificate_hash": "7cda0de731d9e44df6518a4342dc3d97eaa53401"
+          }
+        },
+        {
+          "client_id": "699988666691-jqhi7kql45mljkhukb1r3g9fgcfd89oc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvhEGBr-5D3nSOxekF7BryXt6MFM0vFyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "699988666691-jqhi7kql45mljkhukb1r3g9fgcfd89oc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
